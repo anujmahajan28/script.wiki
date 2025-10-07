@@ -141,3 +141,5 @@ I’ve learned to value teamwork, precision, and adaptability — and most impor
 I’d like to thank my mentors, teammates, and BNP Paribas for giving me this platform to grow both technically and personally.
 
 Thank you for listening. I’m happy to answer any questions.
+
+I would like to refer Mitali Bhole as she has built a strong foundation in Computer Science Engineering from Savitribai Phule Pune University and demonstrated excellence in both web development and data analytics. She has hands-on experience through projects like Free Ride, Civic Nest, and Recruiters Hub, where she integrated front-end design with data-driven insights using React.js, Spring Boot, MySQL, and Power BI. Mitali effectively combines analytical thinking with creative problem-solving, optimizing UI/UX and backend workflows. With certifications in Google Data Analytics and UX Design, she brings a well-rounded skill set, technical curiosity, and a results-focused approach to any role.
