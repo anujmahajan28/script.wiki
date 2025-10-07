@@ -36,7 +36,49 @@ This helped me become more flexible, collaborative, and deadline-oriented.
 
 The shift taught me how important it is to balance technical precision with business understanding.
 
+
+
+Let me share a simple use case from our project MyCreditApp – Request & Decision, which is one of the core applications used within BNP Paribas for managing corporate credit proposals.
+This module supports the entire journey — from request creation to credit decision — and is used across more than 50 countries where the bank operates.
+
 ⸻
+
+🧩 Context
+
+In the banking world, whenever a large corporate client requests a new credit facility — say, a loan or limit increase — that request goes through multiple layers of approval.
+MyCreditApp helps automate and structure this entire process digitally, ensuring accuracy, transparency, and traceability.
+
+The key users involved are:
+	•	Credit Analysts (CA) – who create and structure the credit proposal.
+	•	Relationship Managers (RM) – who validate compliance and greenlight steps.
+	•	Senior Credit Officers (SCO) and Delegation Holders (DH) – who make the final decision.
+	•	Middle Office (CTM) – who record the final decision in downstream systems.
+
+⸻
+
+🔍 Use Case Flow
+
+Let’s take an example.
+
+Suppose a corporate client requests a new term loan.
+Here’s how it flows through MyCreditApp:
+
+	1.	Credit Analyst (CA) logs in and creates a new credit request under the “Request” module.
+They enter client details, facility type, amount, purpose, and attach supporting documents.
+	2.	The request is then sent to the Relationship Manager (RM) for review.
+The RM checks if the request meets internal policies — for example, compliance checks and risk categorization — and either approves or sends it back for revision.
+	3.	Once validated, the proposal moves to the Senior Credit Officer (SCO) or Delegation Holder (DH).
+They analyze the financials, exposure, and risk level, and finally record a decision — Approve, Reject, or Approve with Conditions.
+	4.	After the decision is made, the Middle Office (CTM) updates the final decision into the contract management and downstream systems so that disbursement or facility changes can proceed.
+
+Throughout this process, MyCreditApp tracks every action, assigns tasks to the right role, and keeps all data structured and auditable.
+
+⸻
+
+🧪 My Role and Testing Focus
+
+In this project, I worked in the Testing team for the Request & Decision module.
+My focus was to ensure that each workflow — from request creation to final decision — worked correctly across different roles and jurisdictions.
 
 🟩 Mentor & Manager Support (1–1.5 minutes)
 
